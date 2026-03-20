@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Stas
 
-<!--
-**passtas/passtas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical Director at [64labs](https://64labs.com). I build AI agent systems for composable commerce delivery – the kind that handle real engineering decisions, not the kind that summarise your emails.
 
-Here are some ideas to get you started:
+Currently: designing multi-agent infrastructure that reshapes how we scope, build, and maintain storefront implementations. Previously: 13 years at Astound Commerce, architecting large-scale ecommerce for L'Oréal, Boohoo, ASICS, and others.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I care about systems that compound, engineering governance that runs itself, and building the right thing once.
+
+**Recent OSS:** [Contributed parallel agent page routing to Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp/issues/1019) – fixing multi-agent browser automation so teams of AI agents can work in parallel.
+
+📍 London · [LinkedIn](https://linkedin.com/in/passtas)
+
+> If the contribution graph looks quiet here, check [@spublika64](https://github.com/spublika64) – that's my 64labs work account.
